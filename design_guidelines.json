@@ -1,0 +1,148 @@
+{
+  "theme": "Rich Lord Krishna Divine Theme",
+  "archetype": "5 (Jewel & Luxury) - Adapted for Divine/Devotional Feel",
+  "platform": "mobile_app (Expo React Native)",
+  "colors": {
+    "primary_background": "#0B1F4A",
+    "card_background": "#112255",
+    "accent_gold": "#F5C518",
+    "accent_pink": "#E8748A",
+    "text_primary": "#FDF3E3",
+    "text_secondary": "rgba(253, 243, 227, 0.7)",
+    "success_green": "#4CAF50",
+    "warning_orange": "#FF9800",
+    "danger_red": "#F44336",
+    "border_gold_subtle": "rgba(245, 197, 24, 0.3)"
+  },
+  "typography": {
+    "font_family_heading": "PlayfairDisplay",
+    "font_family_body": "Poppins",
+    "instructions": "Use expo-font to load Playfair Display and Poppins from Google Fonts.",
+    "sizes": {
+      "h1": 32,
+      "h2": 24,
+      "h3": 20,
+      "body_large": 18,
+      "body_medium": 16,
+      "body_small": 14,
+      "caption": 12
+    }
+  },
+  "shadows": {
+    "card_glow": {
+      "shadowColor": "#F5C518",
+      "shadowOffset": { "width": 0, "height": 0 },
+      "shadowOpacity": 0.25,
+      "shadowRadius": 12,
+      "elevation": 8
+    }
+  },
+  "animations": {
+    "card_entrance": {
+      "type": "fade-in + slide-up",
+      "duration": 500,
+      "instructions": "Use react-native-reanimated or standard Animated API to stagger card entrances."
+    }
+  },
+  "layout_and_spacing": {
+    "screen_padding": 20,
+    "card_padding": 16,
+    "card_border_radius": 16,
+    "gap_small": 8,
+    "gap_medium": 16,
+    "gap_large": 24
+  },
+  "components": {
+    "cards": {
+      "background": "#112255",
+      "borderWidth": 1,
+      "borderColor": "rgba(245, 197, 24, 0.3)",
+      "borderRadius": 16,
+      "shadow": "card_glow"
+    },
+    "buttons": {
+      "primary": {
+        "backgroundColor": "#F5C518",
+        "textColor": "#0B1F4A",
+        "borderRadius": 24,
+        "paddingVertical": 12,
+        "paddingHorizontal": 24
+      }
+    },
+    "inputs": {
+      "backgroundColor": "rgba(253, 243, 227, 0.05)",
+      "borderColor": "rgba(245, 197, 24, 0.5)",
+      "borderWidth": 1,
+      "borderRadius": 12,
+      "textColor": "#FDF3E3",
+      "padding": 12
+    },
+    "bottom_tab_bar": {
+      "backgroundColor": "#0B1F4A",
+      "activeTintColor": "#F5C518",
+      "inactiveTintColor": "rgba(253, 243, 227, 0.5)",
+      "borderTopColor": "rgba(245, 197, 24, 0.3)"
+    }
+  },
+  "screens": {
+    "dashboard": {
+      "features": [
+        "Hero stats cards (Total Balance, Spent, Remaining)",
+        "Donut chart for category breakdown",
+        "Weekly bar chart",
+        "Monthly trend line chart",
+        "Budget progress bars per category (green/orange/red based on limit)"
+      ],
+      "instructions": "Stack cards vertically with consistent spacing. Apply staggered entrance animation."
+    },
+    "expenses_list": {
+      "features": [
+        "Filter/Sort options at the top",
+        "List of expenses with Edit/Delete swipe actions or modal",
+        "Each list item shows category icon, note, date, and amount"
+      ]
+    },
+    "expense_entry": {
+      "features": [
+        "Form with Date picker",
+        "Category dropdown/selector (custom categories with colors)",
+        "Amount input (large text)",
+        "Note input"
+      ],
+      "instructions": "Use a bottom sheet or a dedicated screen for adding expenses. Ensure inputs follow the gold/dark theme."
+    }
+  },
+  "media": {
+    "peacock_feather_motifs": [
+      {
+        "url": "https://images.unsplash.com/photo-1608387380799-b27ce6ecb723?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwyfHxwZWFjb2NrJTIwZmVhdGhlciUyMGRhcmt8ZW58MHx8fHwxNzc0NjkxMzg5fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Peacock feather texture for subtle background usage or header overlay"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5399945/pexels-photo-5399945.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Macro peacock feather for decorative hero stats background"
+      }
+    ],
+    "lotus_motifs": [
+      {
+        "url": "https://images.pexels.com/photos/26888489/pexels-photo-26888489.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Dark background pink lotus bud, ideal for an empty state or loading screen graphic"
+      }
+    ],
+    "instructions": "Use these images with heavy transparency/opacity (e.g., 0.1) as background motifs behind cards or screens to maintain readability. Alternatively, implement custom SVG icons for lotus, peacock feather, and flute."
+  },
+  "testing": {
+    "attribute": "testID",
+    "instructions": "All interactive elements MUST use testID (e.g., testID='expense-submit-button')."
+  },
+  "instructions_to_main_agent": [
+    "Initialize the app using Expo with React Native.",
+    "Do NOT set up any backend; use AsyncStorage for all data persistence.",
+    "Use react-native-chart-kit or react-native-gifted-charts for Donut, Bar, and Line charts.",
+    "Load custom fonts 'Playfair Display' (serif) and 'Poppins' (sans-serif) via expo-font.",
+    "Implement bottom tab navigation using @react-navigation/bottom-tabs.",
+    "Ensure all cards have the specific gold glowing shadow and dark blue background.",
+    "Apply the Krishna divine color palette strictly: #0B1F4A (BG), #F5C518 (Gold), #E8748A (Pink), #FDF3E3 (Text).",
+    "Incorporate the peacock/lotus images as subtle opacity backgrounds or use react-native-svg for vector motifs."
+  ]
+}
